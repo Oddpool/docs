@@ -25,6 +25,9 @@ Docs: https://docs.oddpool.com
 ### Whale tracking
 - [Whale tracking overview](https://docs.oddpool.com/whales/overview.md): Monitor large trades across prediction markets.
 - [List events](https://docs.oddpool.com/whales/list-events.md): GET /whales/user/events — list all events you are currently tracking.
+- [Add event](https://docs.oddpool.com/whales/add-event.md): POST /whales/user/events/by-ticker — subscribe to an event so its whale trades appear in your feed and alerts (or POST /whales/user/events/by-url with a Kalshi or Polymarket page URL).
+- [Update event](https://docs.oddpool.com/whales/update-event.md): PATCH /whales/user/events/{event_id} — change the whale threshold for a tracked event.
+- [Remove event](https://docs.oddpool.com/whales/remove-event.md): DELETE /whales/user/events/by-ticker/{exchange}/{event_ticker} — unsubscribe from an event you are tracking (or DELETE /whales/user/events/{event_id} by numeric id).
 - [Get feed](https://docs.oddpool.com/whales/get-feed.md): GET /whales/user/feed — get whale trades for all your tracked events.
 - [Get stats](https://docs.oddpool.com/whales/get-stats.md): GET /whales/user/stats — aggregated statistics for all tracked events.
 - [Event trades](https://docs.oddpool.com/whales/event-trades.md): GET /whales/user/event/{event_id} — whale trades for a specific event.
