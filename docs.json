@@ -181,6 +181,10 @@
     {
       "source": "/institutions/llms-full.txt",
       "destination": "/llms-full.txt"
+    },
+    {
+      "source": "/polymarket/historical-orderbook",
+      "destination": "/polymarket/orderbook"
     }
   ],
   "footer": {
