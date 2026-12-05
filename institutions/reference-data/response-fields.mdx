@@ -88,7 +88,7 @@ An entry in the event's `outcomes`.
   | `will_happen_by_date` | Time-bound binary with a deadline. |
 </ResponseField>
 <ResponseField name="outcome_params" type="object">
-  Type-specific structured parameters. Numeric kinds carry `outcome_params.bucket`; `will_happen_by_date` carries `outcome_params.deadline`; `binary` and `multi_class_named` are `{}`. See [outcome_params shapes](#outcome-params-shapes). Additional non-load-bearing keys may appear alongside `bucket` / `deadline` (`unmatched_in_counterparty`, `residual`, audit keys). Rely on `bucket` / `deadline` and ignore unknown siblings.
+  Type-specific structured parameters. Numeric kinds carry `outcome_params.bucket`; `will_happen_by_date` carries `outcome_params.deadline`; `binary` and `multi_class_named` are `{}`. See [outcome_params shapes](#outcome_params-shapes). Additional non-load-bearing keys may appear alongside `bucket` / `deadline` (`unmatched_in_counterparty`, `residual`, audit keys). Rely on `bucket` / `deadline` and ignore unknown siblings.
 </ResponseField>
 <ResponseField name="entity" type="CanonicalEntity | null">
   The canonical entity this outcome refers to, or `null` for non-entity outcomes such as `Tie` or `Other`. See [Entity](#entity).
